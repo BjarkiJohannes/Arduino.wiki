@@ -9,4 +9,22 @@ Svar: pinni 2 er tengdur í jörð af því að hann er ingangur
 
 iii. Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.
 
+Svar: https://github.com/BjarkiJohannes/BjarkiJohannes.github.io/blob/master/pushbutton_digital_input_1.ino
+
+* 5.2 
+i. Analog to Digital Converter (ADC) er mjög gagnlegur hlutur sem breytir analog spennu á pinna í stafrænt númer. ADC geta verið mjög mismunandi milli örstýringar. ADC á Arduino er 10 bita ADC sem þýðir að það getur greint 1.024 (2 ^ 10) stök analog stig.
+ii. maður mun líklegast sjá ADC gildi mjög nálægt 1023 (eða 5V sem er binary 1) eða mjög nálægt 0 (eða 0V sem er tvöfaldur 0).
+
+* 5.3
+(i.)
+
+Stillir gagnahraðann í bitum á sekúndu (baud) fyrir gagnaflutning. Til að hafa samskipti við Serial Monitor skaltu gæta þess að nota eitt af baudhraðunum sem taldir eru upp í valmyndinni neðst í hægra horninu á skjánum. Þú getur samt tilgreint aðra tíðni - til dæmis til að hafa samskipti yfir pinna 0 og 1 við íhlut sem krefst ákveðins baudhraða. 
+
+9600 bitar á sekúndu er sjálfgefið fyrir Arduino og er fullkomlega fullnægjandi fyrir meirihluta notenda, en þú gætir breytt því í aðra hraða: Serial.begin (57600) myndi stilla Arduino til að senda á 57600 bita á sekúndu. Þú þarft að stilla hvaða hugbúnað sem þú notar á tölvuna þína (eins og raðskjárinn á Arduino IDE) á sama hraða til að sjá gögnin sem send eru.
+
+* 5.4
+
+
+
+
 
