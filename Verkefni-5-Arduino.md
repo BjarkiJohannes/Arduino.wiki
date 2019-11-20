@@ -26,7 +26,7 @@ Stillir gagnahraðann í bitum á sekúndu (baud) fyrir gagnaflutning. Til að h
 
 # 5.4
 **i.**   
-Skrifar hliðstætt gildi (PWM-bylgju) í pinna. Hægt að nota til að kveikja á LED í mismunandi birtustig eða keyra mótor á ýmsum hraða. Eftir call til analogWrite () mun pinninn mynda stöðuga rétthyrnda bylgju af tiltekinni skylduferli þar til næsta call til analogWrite () (eða call til digitalRead () eða digitalWrite ()) á sama pinna.
+það skrifar hliðstætt gildi (PWM-bylgju) í pinna. Hægt að nota til að kveikja á LED í mismunandi birtustig eða keyra mótor á ýmsum hraða. Eftir call til analogWrite () mun pinninn mynda stöðuga rétthyrnda bylgju af tiltekinni skylduferli þar til næsta call til analogWrite () (eða call til digitalRead () eða digitalWrite ()) á sama pinna.
 
 duty cycle: milli 0 (alltaf slökkt) og 255 (alltaf á). Leyfðar data types: int.
 
